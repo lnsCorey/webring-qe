@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "siteUrl": "https://lnsCorey.github.com/webring-qe",
-  "did": "did:web:lnscorey.github.com:webring-qe",
-  "updatedAt": "2026-12-04T17:56:55.188Z",
+  "siteUrl": "https://lnsCorey.github.io/webring-qe",
+  "did": "did:web:lnscorey.github.io:webring-qe",
+  "updatedAt": "2026-12-04T17:58:31.607Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -19,25 +19,25 @@
   },
   "documents": {
     "did": {
-      "sha256": "89f2251039111cc175a2a523c3970ffd954a734cf343bd259372dde98bb630e7"
+      "sha256": "5a08de970d1a57a9f17a8bc5eabea61a0bc7d5ce49d17b0234216ce102561011"
     },
     "profile": {
-      "sha256": "aaf5ebcaaaf2fd0bc338ebe0a096db306377895d9607f560c839cfec6605c7cb"
+      "sha256": "eaa4d3686e52ddc20a213f92123d320557d45572ef1018f8cb8e53f33e388aee"
     },
     "albums": {
-      "sha256": "f4862adaf14e90f7df182e5031c7116b01db540314b1b6113a92c5fc4d842d43"
+      "sha256": "d853e542a4e04613a138d14f0ac52a0c012eca29827e7f9beff359f1cea9dd04"
     },
     "items": {
-      "sha256": "7395b900dcb9591eccccb1e8b4a6fe0386075017ef0832be7fa228efabd7a267"
+      "sha256": "54ab5bb83bb31b3e450d4625b63da33def0cf8bd070895d50bb0c0675b683dc4"
     },
     "connections": {
-      "sha256": "16733eedc2b3e553ccf11f02567dbf23715b8abe15612d2b211f922c36f7c2db"
+      "sha256": "49e09cdacf1c4c06f86e920a39bdca0896af23452a4f7ee6f3fc0d376907ec80"
     }
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:56:55.188Z",
-    "verificationMethod": "did:web:lnscorey.github.com:webring-qe#key-1",
-    "signatureValue": "x3Qw2Y-GX-ZXV6gueufSyXW8KBHpgBv-rrBTR0wQJWb_rKjYevyRj-PNTO-p7Kv30pv6Cn5Hym9LKYNJ0k_JAg"
+    "created": "2026-12-04T17:58:31.607Z",
+    "verificationMethod": "did:web:lnscorey.github.io:webring-qe#key-1",
+    "signatureValue": "WJpjGc7D8wCa_g6-AQIOHtUoHFgIVgUblqMA32ELJYA0dE2fmHCwrhFYD8mx2kiBHpyxlqzCC6lyN4V-3-UGBA"
   }
 }

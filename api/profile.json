@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "did": "did:web:lnscorey.github.com:webring-qe",
-  "siteUrl": "https://lnsCorey.github.com/webring-qe",
+  "did": "did:web:lnscorey.github.io:webring-qe",
+  "siteUrl": "https://lnsCorey.github.io/webring-qe",
   "handle": "lnscorey.github.com",
   "displayName": "webring-qe",
   "tagline": "Principal Quality Engineer",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T17:56:55.188Z",
+  "updatedAt": "2026-12-04T17:58:31.607Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:56:55.188Z",
-    "verificationMethod": "did:web:lnscorey.github.com:webring-qe#key-1",
-    "signatureValue": "mFJVkZMhgDoQO0u9EIAY0ET4VlMdcMKTB9DxFcLIUkP9Ei-Lq8ZVfaI9TiP9WFRj799JJrKON6hSUdEcsI93Bg"
+    "created": "2026-12-04T17:58:31.607Z",
+    "verificationMethod": "did:web:lnscorey.github.io:webring-qe#key-1",
+    "signatureValue": "ISp5gOm-uecPDfYsQ-WEqzaFLaO8ctkzZ-w3Owb2NSHd_RaS7AOlqC2jT029rGhtPtBLBGEHv6tqp_PymNYIAQ"
   }
 }
