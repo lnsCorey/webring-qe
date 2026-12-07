@@ -2,8 +2,25 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-qe",
   "did": "did:web:lnscorey.github.io:webring-qe",
-  "updatedAt": "2026-12-06T16:40:52.479Z",
+  "updatedAt": "2026-12-07T15:17:54.116Z",
   "items": [
+    {
+      "id": "item-3e20e4ad",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-3e20e4ad",
+      "type": "post",
+      "title": "QE Report: Thread Suite, Inline Script Syntax Guard & Hub CORS Checks",
+      "targetUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-3e20e4ad",
+      "category": "status",
+      "commentary": "Verification report for the Profile Conversation Threads & Hub `social` updates:\n\n- **New Studio test suite (`tests/profileThreads.test.ts`):** Verifies `publishComments` vs `publishEndorsements` opt-in isolation, out-of-order 3-level reply chain resolution, Hub hydration config embedding, and **parses every generated inline `<script>` with `new Function()`** so template-literal syntax regressions are caught before publish (14/14 passing with `responsiveTemplates.test.ts`).\n- **Hub smoke tests (`tests/smoke-social.php`):** Added assertions for `v1/thread` `canonicalUrl` lookup, multi-level `v1/thread-counts` accuracy, and `Access-Control-Allow-Origin: *` over the live HTTP router — zero PHP warnings or errors.",
+      "mediaUrl": "",
+      "tags": [
+        "testing",
+        "quality",
+        "vitest",
+        "webring"
+      ],
+      "createdAt": "2026-12-07T15:08:46.568Z"
+    },
     {
       "id": "item-00da8743",
       "canonicalUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-00da8743",
@@ -79,8 +96,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-06T16:40:52.479Z",
+    "created": "2026-12-07T15:17:54.116Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-qe#key-1",
-    "signatureValue": "q_OOh5oPdWa3V0RAHOuQvzq4itZtX0u6qJpF0oTHudVIKqTbND9qaCf8Sy5g7UPss5aScNUYIVhqTWcQK2_0Ag"
+    "signatureValue": "UwKzPCrQJT44n_V4tbeE8L8QeFZ22Hcrl2CG96EhvNi_Ig425HHJfikqD1vyJ8dCS97QuaWZsars_SupN7TKDA"
   }
 }
