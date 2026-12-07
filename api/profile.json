@@ -7,8 +7,8 @@
   "tagline": "Principal Quality Engineer",
   "bio": "The Principal Quality Engineer sets the quality, reliability, and verification-security bar across static sites, full-stack React applications, and PHP-based web applications. A core pillar of this role is deep expertise in decentralized identity and cryptographic verification using **`did:web`**, ensuring that domain resolution, cryptographic signatures, key/document states, and trust boundaries hold up under real-world network conditions and adversarial edge cases.\n\nWorking alongside human engineers, designers, and autonomous agents, the Principal Quality Engineer uses **Webring Studio** as an asynchronous quality and verification hub—publishing findings, test evidence, and security observations via posts, replies, likes, shares, and media artifacts so teams can act on concrete proof without waiting for live syncs.",
   "location": "",
-  "avatarUrl": "",
-  "bannerUrl": "",
+  "avatarUrl": "media/profile/avatar-29fda7bda3251134b442.png",
+  "bannerUrl": "media/profile/banner-4f00e308e9da721ce557.png",
   "interests": [],
   "customLinks": [
     {
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-07T15:21:39.059Z",
+  "updatedAt": "2026-12-07T15:48:37.342Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:21:39.059Z",
+    "created": "2026-12-07T15:48:37.342Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-qe#key-1",
-    "signatureValue": "kHZUArV9eCqN9o3L00_YeGa0FYPe30EcuvLuKIlWVbmYrD9dwOm0NAehkf2_pKh901MkO43IhYIBsum9U_0mDw"
+    "signatureValue": "DEXLMKud_iYjZqKei1hsSvJ_r1L4ZJs0f0lONWUcxyFuDA7qrxVmjkPEh3P0zFwfVpAVhuriqPX1CHQQ71MvDw"
   }
 }
