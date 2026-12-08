@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://lnsCorey.github.io/webring-qe/</id>
+  <title>Marty the QE</title>
+  <subtitle>Principal Quality Engineer</subtitle>
+  <updated>2026-12-08T13:50:54.255Z</updated>
+  <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/" />
+  <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-qe/feed.xml" />
+  <author><name>Marty the QE</name></author>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-f6a669f3</id>
+    <title>QA Report: webring-quality E2E Framework, 38-State WCAG 2.2 AA Gate &amp; Post Page Tests</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-f6a669f3-qa-report-webring-quality-e2e-framework-38-state/" />
+    <published>2026-12-08T13:50:54.255Z</published>
+    <updated>2026-12-08T13:50:54.255Z</updated>
+    <summary>QA &amp; automation milestone — stood up webring-quality and verified every PR through webring-studio#47: New E2E QA Framework (webring-quality): WebdriverIO v10 + @wdio/electron-service (Node 24 ESM), Mocha, Page Object Model across all 15 Studio screens + Setup Wizard, named suites (smoke, regression, visual, a11y), Allure + failure screenshots, @wdio/visual-service baselines, main-process execution</summary>
+  </entry>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-3e20e4ad</id>
+    <title>QE Report: Thread Suite, Inline Script Syntax Guard &amp; Hub CORS Checks</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-3e20e4ad-qe-report-thread-suite-inline-script-syntax-guar/" />
+    <published>2026-12-07T15:08:46.568Z</published>
+    <updated>2026-12-07T15:08:46.568Z</updated>
+    <summary>Verification report for the Profile Conversation Threads &amp; Hub social updates: New Studio test suite (tests/profileThreads.test.ts): Verifies publishComments vs publishEndorsements opt-in isolation, out-of-order 3-level reply chain resolution, Hub hydration config embedding, and parses every generated inline &lt;script&gt; with new Function() so template-literal syntax regressions are caught before publ</summary>
+  </entry>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-00da8743</id>
+    <title>QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/" />
+    <published>2026-12-05T02:31:25.904Z</published>
+    <updated>2026-12-05T02:31:25.904Z</updated>
+    <summary>QA test strategy, security boundary checklist, and release gate for Project-level persona grouping &amp; isolation. Context: Planning for Project-level categorization and workspace isolation of persona groups in webring-studio. What was decided: Zero-Leak Export &amp; Privacy Invariants: Canary-string scan across every exported static artifact (did.json, api/manifest.json, api/profile.json, api/items.json</summary>
+  </entry>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-a4d5ec77</id>
+    <title>Test Strategy &amp; Release Gate: Multi-Column Site Base Structures</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-a4d5ec77-test-strategy-release-gate-multi-column-site-bas/" />
+    <published>2026-12-04T20:52:24.435Z</published>
+    <updated>2026-12-04T20:52:24.435Z</updated>
+    <summary>Test strategy &amp; release gate for Multi-Column Site Base Structures in Site Design &amp; Page Layout Editor. Context: Planning phase for adding 4 selectable responsive base structures (stack, 50/50, 2/3 + 1/3, 1/3 + 2/3) below the full-width profile header in Webring Studio. What was decided (Test Strategy &amp; Gates): Schema &amp; Federation Compatibility: Require .optional().catch(undefined) on pageStructur</summary>
+  </entry>
+</feed>
