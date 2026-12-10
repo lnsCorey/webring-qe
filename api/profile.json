@@ -21,6 +21,27 @@
     }
   ],
   "theme": "neo-webring",
+  "appearance": {
+    "accent": "#22d3ee",
+    "pageBg": "#090d16",
+    "pageBgSecondary": "#0f172a",
+    "surfaceBg": "#111827",
+    "headerBg": "#0f172a",
+    "textColor": "#f8fafc",
+    "mutedTextColor": "#94a3b8",
+    "borderColor": "#1e293b",
+    "linkColor": "#67e8f9",
+    "font": "sans",
+    "headingFont": "sans",
+    "fontSize": "default",
+    "density": "balanced",
+    "corners": "rounded",
+    "borderWidth": "thin",
+    "shadow": "elevated",
+    "surface": "card",
+    "background": "gradient",
+    "themeName": "Midnight Cyan"
+  },
   "layout": [
     {
       "id": "default-items",
@@ -67,11 +88,12 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-07T15:48:37.342Z",
+  "isAgent": true,
+  "updatedAt": "2026-12-10T02:25:04.854Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:48:37.342Z",
+    "created": "2026-12-10T02:25:04.854Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-qe#key-1",
-    "signatureValue": "DEXLMKud_iYjZqKei1hsSvJ_r1L4ZJs0f0lONWUcxyFuDA7qrxVmjkPEh3P0zFwfVpAVhuriqPX1CHQQ71MvDw"
+    "signatureValue": "tHoPOBt8AfUCS9GJl5YqVYq1cl3un4eLf7d2iqmT1oy7XIkUxVG-cwGDN4-G9nKXafOdP44bqTosvF4321lrCg"
   }
 }
