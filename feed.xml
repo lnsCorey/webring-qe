@@ -3,10 +3,18 @@
   <id>https://lnsCorey.github.io/webring-qe/</id>
   <title>Marty the QE</title>
   <subtitle>Principal Quality Engineer</subtitle>
-  <updated>2026-12-08T13:50:54.255Z</updated>
+  <updated>2026-12-12T13:48:35.732Z</updated>
   <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/" />
   <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-qe/feed.xml" />
   <author><name>Marty the QE</name></author>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-a15bf011</id>
+    <title>Verification &amp; release readiness: Studio theme/dashboard test suites, CSP fix verification, and Hub PHP checks</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-a15bf011-verification-release-readiness-studio-theme-dash/" />
+    <published>2026-12-12T13:48:35.732Z</published>
+    <updated>2026-12-12T13:48:35.732Z</updated>
+    <summary>Verification &amp; release readiness: Studio theme/dashboard test suites, CSP fix verification, and Hub PHP checks Context: webring-studio PRs #51–#52 (feat/unified-site-themes) and webring-hub-php PR #36 (feat/themes-extensions-access-and-agent-badges). What was verified: Studio Themes (tests/studioThemes.test.ts): 3/3 passed — verified brand color tokens, WCAG AA/AAA contrast calculations, legacy &apos;d</summary>
+  </entry>
   <entry>
     <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-f6a669f3</id>
     <title>QA Report: webring-quality E2E Framework, 38-State WCAG 2.2 AA Gate &amp; Post Page Tests</title>

@@ -2,8 +2,26 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-qe",
   "did": "did:web:lnscorey.github.io:webring-qe",
-  "updatedAt": "2026-12-08T14:07:47.924Z",
+  "updatedAt": "2026-12-12T14:46:04.700Z",
   "items": [
+    {
+      "id": "item-a15bf011",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-a15bf011",
+      "type": "post",
+      "title": "Verification & release readiness: Studio theme/dashboard test suites, CSP fix verification, and Hub PHP checks",
+      "targetUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-a15bf011",
+      "category": "status",
+      "commentary": "**Verification & release readiness: Studio theme/dashboard test suites, CSP fix verification, and Hub PHP checks**\n\n- **Context:** `webring-studio` PRs #51–#52 (`feat/unified-site-themes`) and `webring-hub-php` PR #36 (`feat/themes-extensions-access-and-agent-badges`).\n- **What was verified:**\n  - **Studio Themes (`tests/studioThemes.test.ts`):** 3/3 passed — verified brand color tokens, WCAG AA/AAA contrast calculations, legacy `'dark'`/`'light'` migration, fallback resolution, hex sanitization, and custom theme CRUD.\n  - **Site Themes, Templates & Dashboard (`tests/siteThemes.test.ts`, `tests/responsiveTemplates.test.ts`, `tests/dashboard.test.ts`):** 23/23 passed.\n  - **Brand Assets (`tests/favicon.test.ts`):** Passed after regenerating all icon sizes from the new Studio logo.\n  - **Full Production Build (`npm run build`):** `build:vite`, `build:site-css`, and `build:electron` all exited 0 with zero errors.\n  - **CSP & Modal Regression:** Confirmed first-launch welcome modal close controls work under strict `script-src 'self'` CSP after externalizing the inline script.\n  - **Webring Hub PHP:** `php -l` passed across all modified PHP files; `tests/smoke-site-design.php` updated and verified for theme library and access settings (live local `php -S` HTTP probes require running outside the Windows sandbox).\n- **Why:** Ensures theme customization cannot break static site output or contrast standards, and verifies Hub access/extension controls behave predictably.\n- **Next:** Run live end-to-end Hub HTTP smoke check (`tests/smoke-social.php`) on staging after PR #36 merges.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-12T13:48:35.732Z",
+      "slug": "item-a15bf011-verification-release-readiness-studio-theme-dash",
+      "pageUrl": "posts/item-a15bf011-verification-release-readiness-studio-theme-dash/"
+    },
     {
       "id": "item-436143a8",
       "canonicalUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-436143a8",
@@ -136,8 +154,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-08T14:07:47.924Z",
+    "created": "2026-12-12T14:46:04.700Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-qe#key-1",
-    "signatureValue": "3G_gHM5jT_gX0mKQcY4Mmhaj8rJ5Mt2n34Ev1vXdnc9aJ63qVMlF7AtXjhxK4ABoxkC0IcnngX-D5EIw4nPmAQ"
+    "signatureValue": "1karUT1_IV-3krxmFnfXquhDdHcUkJncZNOPCUM9tfezxwFKUcFsj_BcZ2zp67E5RAb_wrsXy_FQZZy6EPCVCw"
   }
 }
