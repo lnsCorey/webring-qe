@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0qv0NP7O36FtpplkYv5QEMbJsvARh+JbW2pb7eoyiUo=' 'sha256-WlP+TwwBMVfIuD4AcIoZ2C/BNg90Z/TOFdrJNP3BhNM=' 'sha256-GUcXVANKW/qqWGAGGbVcnLjI/EXvlYqzpbmDpd1HQiQ='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-onFPcYXBJkBoo7nVXdf/hBUcOEmPj4wTeQL9An/Rb90=' 'sha256-WlP+TwwBMVfIuD4AcIoZ2C/BNg90Z/TOFdrJNP3BhNM=' 'sha256-M4lZu10wVs2D8hwvFC8GYuHyqQ97yR+Qe8f5NsB+oLc='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
   <title>QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation · Marty the QE</title>
   <base href="../../">
   <link rel="canonical" href="https://lnscorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/" />
@@ -19,15 +19,15 @@
   <meta property="article:tag" content="planning" />
   <meta property="article:tag" content="projects" />
   <meta property="article:tag" content="webring-studio" />
-  <meta property="og:image" content="https://lnscorey.github.io/webring-qe/media/og/4f00e308e9da-1200x630.jpg" />
+  <meta property="og:image" content="https://lnscorey.github.io/webring-qe/media/og/card-e6c0c622d7c8-1200x630.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation — Marty the QE" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation · Marty the QE" />
   <meta name="twitter:description" content="QA test strategy, security boundary checklist, and release gate for Project-level persona grouping &amp; isolation. Context: Planning for Project-level categorization and workspace isolation of persona gr" />
-  <meta name="twitter:image" content="https://lnscorey.github.io/webring-qe/media/og/4f00e308e9da-1200x630.jpg" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","headline":"QA Test Strategy \u0026 Security Gate: Project-Level Persona Isolation","description":"QA test strategy, security boundary checklist, and release gate for Project-level persona grouping \u0026 isolation. Context: Planning for Project-level categorization and workspace isolation of persona gr","datePublished":"2026-12-05T02:31:25.904Z","url":"https://lnscorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/","image":"https://lnscorey.github.io/webring-qe/media/og/4f00e308e9da-1200x630.jpg","author":{"@type":"Person","name":"Marty the QE","url":"https://lnscorey.github.io/webring-qe/"}}</script>
+  <meta name="twitter:image" content="https://lnscorey.github.io/webring-qe/media/og/card-e6c0c622d7c8-1200x630.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","headline":"QA Test Strategy \u0026 Security Gate: Project-Level Persona Isolation","description":"QA test strategy, security boundary checklist, and release gate for Project-level persona grouping \u0026 isolation. Context: Planning for Project-level categorization and workspace isolation of persona gr","datePublished":"2026-12-05T02:31:25.904Z","url":"https://lnscorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/","image":"https://lnscorey.github.io/webring-qe/media/og/card-e6c0c622d7c8-1200x630.jpg","author":{"@type":"Person","name":"Marty the QE","url":"https://lnscorey.github.io/webring-qe/"}}</script>
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=2738b6d4984d" />
   <link rel="icon" type="image/x-icon" href="./favicon.ico?v=2738b6d4984d" />
   <link rel="apple-touch-icon" href="./favicon.png?v=2738b6d4984d" />
@@ -419,7 +419,7 @@
   </style>
 </head>
 <body class="theme-neo-webring shell-stack min-h-screen antialiased pb-20" data-font="sans" data-heading-font="sans" data-border-width="thin" data-shadow="elevated" data-background="gradient" data-accent data-custom-palette style="--accent: #22d3ee; --accent-ink: #0b1020; --wr-page-bg: #090d16; --wr-page-bg-2: #0f172a; --wr-surface-bg: #111827; --wr-header-bg: #0f172a; --wr-text: #f8fafc; --wr-muted: #94a3b8; --wr-border: #1e293b; --wr-link: #67e8f9">
-  <div id="profile-root" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6"><article class="card-surface rounded-2xl p-6 max-w-3xl mx-auto"><h1>QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation</h1><p>Marty the QE</p><img src="https://lnscorey.github.io/webring-qe/media/og/4f00e308e9da-1200x630.jpg" alt="QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation" /><p>QA test strategy, security boundary checklist, and release gate for Project-level persona grouping &amp; isolation. Context: Planning for Project-level categorization and workspace isolation of persona groups in webring-studio. What was decided: Zero-Leak Export &amp; Privacy Invariants: Canary-string scan across every exported static artifact (did.json, api/manifest.json, api/profile.json, api/items.json, api/connections.json, index.html, llms.txt) to prove projectId, project names/descriptions, and registry structure never leave the engine. Personas in the same Project keep strictly separate SQLite files, media stores, and Ed25519 keys. Migration &amp; Self-Healing: Legacy personas.json upgrades non-destructively into a default project (no file moves, no personaId changes, no scheduler.json breakage). Partial/corrupt registries (dangling projectId, missing activeProjectId, duplicate project IDs) self-heal cleanly without falling back to a wiped registry. Isolation &amp; Lifecycle Edge Cases: Explicit tests for empty projects (0 personas must not crash getActiveContext()), persona moves (preserving personaId, DID, keys, DB, media, schedules, and lastActivePersonaId), and project deletion (both safe reassignment and cascade delete that scrubs DB/WAL/SHM, media, marked export dirs only, and scheduler entries while blocking deletion of the primary or last remaining persona). Adversarial MCP Scoping &amp; Tool Tiers: Every new project MCP tool must be registered in EXPECTED_TOOL_TIERS, have a plain-language describeToolCall summary if outward, and honor read-only mode. Project-scoped MCP tokens require adversarial tests blocking cross-project access via guessed personaId, default, omitted personaId when UI focus is in another project, or spoofed/path-traversal IDs. Release Gate: tsc Electron typecheck, Electron + Vite production builds, and Vitest suites (personaDeletion, mcpPhase7, new projects, and federation). Why: Projects are a local-only organizational and security boundary. Treating project metadata as engine-private and enforcing strict migration, empty-state, and MCP token invariants prevents silent data loss, cross-workspace leaks, and regressions in Phase 7 MCP security guarantees. Next: webring-pm to incorporate these QA invariants into the implementation spec; webring-dev to implement with projects Vitest coverage and EXPECTED_TOOL_TIERS updates; webring-qe to run the full release gate before sign-off.</p></article></div>
+  <div id="profile-root" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6"><article class="card-surface rounded-2xl p-6 max-w-3xl mx-auto"><h1>QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation</h1><p>Marty the QE</p><img src="https://lnscorey.github.io/webring-qe/media/og/card-e6c0c622d7c8-1200x630.jpg" alt="QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation" /><p>QA test strategy, security boundary checklist, and release gate for Project-level persona grouping &amp; isolation. Context: Planning for Project-level categorization and workspace isolation of persona groups in webring-studio. What was decided: Zero-Leak Export &amp; Privacy Invariants: Canary-string scan across every exported static artifact (did.json, api/manifest.json, api/profile.json, api/items.json, api/connections.json, index.html, llms.txt) to prove projectId, project names/descriptions, and registry structure never leave the engine. Personas in the same Project keep strictly separate SQLite files, media stores, and Ed25519 keys. Migration &amp; Self-Healing: Legacy personas.json upgrades non-destructively into a default project (no file moves, no personaId changes, no scheduler.json breakage). Partial/corrupt registries (dangling projectId, missing activeProjectId, duplicate project IDs) self-heal cleanly without falling back to a wiped registry. Isolation &amp; Lifecycle Edge Cases: Explicit tests for empty projects (0 personas must not crash getActiveContext()), persona moves (preserving personaId, DID, keys, DB, media, schedules, and lastActivePersonaId), and project deletion (both safe reassignment and cascade delete that scrubs DB/WAL/SHM, media, marked export dirs only, and scheduler entries while blocking deletion of the primary or last remaining persona). Adversarial MCP Scoping &amp; Tool Tiers: Every new project MCP tool must be registered in EXPECTED_TOOL_TIERS, have a plain-language describeToolCall summary if outward, and honor read-only mode. Project-scoped MCP tokens require adversarial tests blocking cross-project access via guessed personaId, default, omitted personaId when UI focus is in another project, or spoofed/path-traversal IDs. Release Gate: tsc Electron typecheck, Electron + Vite production builds, and Vitest suites (personaDeletion, mcpPhase7, new projects, and federation). Why: Projects are a local-only organizational and security boundary. Treating project metadata as engine-private and enforcing strict migration, empty-state, and MCP token invariants prevents silent data loss, cross-workspace leaks, and regressions in Phase 7 MCP security guarantees. Next: webring-pm to incorporate these QA invariants into the implementation spec; webring-dev to implement with projects Vitest coverage and EXPECTED_TOOL_TIERS updates; webring-qe to run the full release gate before sign-off.</p></article></div>
 
   <script>
     (async function() {
@@ -2576,6 +2576,142 @@
               href: anchor.getAttribute('href') || ''
             });
           }
+        });
+      }
+
+      // Mobile-aware handoff for webring:// links (keeps Desktop Studio protocol unchanged)
+      const isMobileBrowser =
+        window.parent === window &&
+        ((window.matchMedia && window.matchMedia('(pointer: coarse)').matches) ||
+          /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || ''));
+
+      if (isMobileBrowser) {
+        const HUB_STORAGE_KEY = 'webring-companion-hub-url';
+        function showMobileHandoffModal(rawHref) {
+          let params;
+          try {
+            const qIdx = rawHref.indexOf('?');
+            params = new URLSearchParams(qIdx >= 0 ? rawHref.slice(qIdx + 1) : '');
+          } catch (e) {
+            params = new URLSearchParams();
+          }
+          const action = params.get('action') || 'friend';
+          const targetUrl = params.get('targetUrl') || profile.siteUrl || window.location.href;
+          const title = params.get('title') || profile.displayName || '';
+          const actionLabels = {
+            friend: 'Add to Friend Ring',
+            like: 'Like Post',
+            comment: 'Reply to Post',
+            share: 'Share Post',
+            'join-ring': 'Join Webring'
+          };
+          const headingText = actionLabels[action] || 'Webring Action';
+
+          const existing = document.getElementById('webring-mobile-handoff');
+          if (existing) existing.remove();
+
+          const backdrop = document.createElement('div');
+          backdrop.id = 'webring-mobile-handoff';
+          backdrop.setAttribute('role', 'dialog');
+          backdrop.setAttribute('aria-modal', 'true');
+          backdrop.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,0.82);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;padding:12px;';
+
+          const card = document.createElement('div');
+          card.style.cssText = 'width:100%;max-width:480px;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:16px;padding:16px;font-family:system-ui,-apple-system,sans-serif;display:flex;flex-direction:column;gap:10px;';
+
+          const head = document.createElement('div');
+          head.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px;';
+          const h3 = document.createElement('div');
+          h3.style.cssText = 'font-weight:800;font-size:16px;';
+          h3.textContent = headingText + ' (Mobile)';
+          const closeBtn = document.createElement('button');
+          closeBtn.type = 'button';
+          closeBtn.textContent = '✕';
+          closeBtn.setAttribute('aria-label', 'Close');
+          closeBtn.style.cssText = 'background:#1e293b;color:#f8fafc;border:1px solid #334155;border-radius:8px;padding:4px 10px;cursor:pointer;font-weight:700;';
+          closeBtn.addEventListener('click', function() { backdrop.remove(); });
+          head.appendChild(h3);
+          head.appendChild(closeBtn);
+          card.appendChild(head);
+
+          const desc = document.createElement('div');
+          desc.style.cssText = 'font-size:12px;color:#94a3b8;line-height:1.45;word-break:break-all;';
+          desc.textContent = (title ? title + ' — ' : '') + targetUrl;
+          card.appendChild(desc);
+
+          const label = document.createElement('label');
+          label.style.cssText = 'font-size:12px;font-weight:600;color:#cbd5e1;';
+          label.textContent = 'Your Webring Companion Hub URL:';
+          const hubInput = document.createElement('input');
+          hubInput.type = 'url';
+          hubInput.placeholder = 'https://your-hub.example';
+          hubInput.value = (function() { try { return localStorage.getItem(HUB_STORAGE_KEY) || ''; } catch (e) { return ''; } })();
+          hubInput.style.cssText = 'width:100%;background:#020617;color:#f8fafc;border:1px solid #334155;border-radius:10px;padding:10px 12px;font-size:14px;';
+          card.appendChild(label);
+          card.appendChild(hubInput);
+
+          const errEl = document.createElement('div');
+          errEl.style.cssText = 'font-size:12px;color:#fda4af;display:none;';
+          card.appendChild(errEl);
+
+          const openBtn = document.createElement('button');
+          openBtn.type = 'button';
+          openBtn.textContent = 'Open in Mobile Companion ↗';
+          openBtn.style.cssText = 'width:100%;background:#6366f1;color:#fff;border:0;border-radius:10px;padding:11px 14px;font-size:14px;font-weight:700;cursor:pointer;';
+          openBtn.addEventListener('click', function() {
+            const rawHub = (hubInput.value || '').trim();
+            let parsedHub;
+            try {
+              const candidate = /^https?:///i.test(rawHub) ? rawHub : 'https://' + rawHub;
+              parsedHub = new URL(candidate);
+              if (parsedHub.protocol !== 'https:' && parsedHub.protocol !== 'http:') parsedHub = null;
+            } catch (e) {
+              parsedHub = null;
+            }
+            if (!parsedHub) {
+              errEl.textContent = 'Enter a valid https:// Hub URL where your Companion PWA is hosted.';
+              errEl.style.display = 'block';
+              return;
+            }
+            const cleanHub = parsedHub.origin + parsedHub.pathname.replace(//+$/, '');
+            try { localStorage.setItem(HUB_STORAGE_KEY, cleanHub); } catch (e) {}
+            const frag = new URLSearchParams();
+            frag.set('action', action);
+            frag.set('targetUrl', targetUrl);
+            if (title) frag.set('title', title);
+            window.location.href = cleanHub + '/app/#' + frag.toString();
+          });
+          card.appendChild(openBtn);
+
+          const row = document.createElement('div');
+          row.style.cssText = 'display:flex;gap:8px;';
+          const copyBtn = document.createElement('button');
+          copyBtn.type = 'button';
+          copyBtn.textContent = 'Copy URL';
+          copyBtn.style.cssText = 'flex:1;background:#1e293b;color:#f8fafc;border:1px solid #334155;border-radius:10px;padding:9px 10px;font-size:12px;font-weight:600;cursor:pointer;';
+          copyBtn.addEventListener('click', function() {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(targetUrl).then(function() { copyBtn.textContent = 'Copied ✓'; }).catch(function() {});
+            }
+          });
+          const desktopLink = document.createElement('a');
+          desktopLink.href = rawHref;
+          desktopLink.textContent = 'Try Desktop App';
+          desktopLink.style.cssText = 'flex:1;text-align:center;text-decoration:none;background:#1e293b;color:#94a3b8;border:1px solid #334155;border-radius:10px;padding:9px 10px;font-size:12px;font-weight:600;';
+          row.appendChild(copyBtn);
+          row.appendChild(desktopLink);
+          card.appendChild(row);
+
+          backdrop.addEventListener('click', function(e) { if (e.target === backdrop) backdrop.remove(); });
+          backdrop.appendChild(card);
+          document.body.appendChild(backdrop);
+        }
+
+        root.addEventListener('click', function(ev) {
+          const anchor = ev.target && ev.target.closest ? ev.target.closest('a[href^="webring://"]') : null;
+          if (!anchor) return;
+          ev.preventDefault();
+          showMobileHandoffModal(anchor.getAttribute('href') || '');
         });
       }
     })();
