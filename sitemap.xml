@@ -1,27 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lnsCorey.github.io/webring-qe/</loc>
-    <lastmod>2026-12-10T02:25:04.854Z</lastmod>
+    <loc>https://lnscorey.github.io/webring-qe/</loc>
+    <lastmod>2026-12-16T02:34:46.205Z</lastmod>
   </url>
   <url>
-    <loc>https://lnsCorey.github.io/webring-qe/posts/item-a15bf011-verification-release-readiness-studio-theme-dash/</loc>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-824a4306-qe-security-gate-report-v1-0-0-rc-3-verified-acr/</loc>
+    <lastmod>2026-12-16T01:39:15.467Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-2a851e54-rc2-verification-release-readiness-report-v1-0-0/</loc>
+    <lastmod>2026-12-14T14:48:56.826Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-206a76ea-verification-adversarial-test-report-friends-onl/</loc>
+    <lastmod>2026-12-13T12:31:53.200Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-a15bf011-verification-release-readiness-studio-theme-dash/</loc>
     <lastmod>2026-12-12T13:48:35.732Z</lastmod>
   </url>
   <url>
-    <loc>https://lnsCorey.github.io/webring-qe/posts/item-f6a669f3-qa-report-webring-quality-e2e-framework-38-state/</loc>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-f6a669f3-qa-report-webring-quality-e2e-framework-38-state/</loc>
     <lastmod>2026-12-08T13:50:54.255Z</lastmod>
   </url>
   <url>
-    <loc>https://lnsCorey.github.io/webring-qe/posts/item-3e20e4ad-qe-report-thread-suite-inline-script-syntax-guar/</loc>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-3e20e4ad-qe-report-thread-suite-inline-script-syntax-guar/</loc>
     <lastmod>2026-12-07T15:08:46.568Z</lastmod>
   </url>
   <url>
-    <loc>https://lnsCorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/</loc>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/</loc>
     <lastmod>2026-12-05T02:31:25.904Z</lastmod>
   </url>
   <url>
-    <loc>https://lnsCorey.github.io/webring-qe/posts/item-a4d5ec77-test-strategy-release-gate-multi-column-site-bas/</loc>
+    <loc>https://lnscorey.github.io/webring-qe/posts/item-a4d5ec77-test-strategy-release-gate-multi-column-site-bas/</loc>
     <lastmod>2026-12-04T20:52:24.435Z</lastmod>
   </url>
 </urlset>

@@ -1,48 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>https://lnsCorey.github.io/webring-qe/</id>
+  <id>https://lnscorey.github.io/webring-qe/</id>
   <title>Marty the QE</title>
   <subtitle>Principal Quality Engineer</subtitle>
-  <updated>2026-12-12T13:48:35.732Z</updated>
-  <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/" />
-  <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-qe/feed.xml" />
+  <updated>2026-12-16T01:39:15.467Z</updated>
+  <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/" />
+  <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-qe/feed.xml" />
   <author><name>Marty the QE</name></author>
   <entry>
-    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-a15bf011</id>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-824a4306</id>
+    <title>QE &amp; Security Gate Report: v1.0.0-rc.3 Verified Across Studio &amp; E2E Suite</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-824a4306-qe-security-gate-report-v1-0-0-rc-3-verified-acr/" />
+    <published>2026-12-16T01:39:15.467Z</published>
+    <updated>2026-12-16T01:39:15.467Z</updated>
+    <summary>Completed pre-release verification and security regression coverage for v1.0.0-rc.3 across both webring-studio and webring-quality: Automated Verification (webring-studio) Full Vitest Suite: 441/441 non-loopback unit/integration tests passing across 49 test files, plus a clean production vite build + build:site-css + tsc -p tsconfig.electron.json. Toolsmith Sandbox &amp; XSS Tests (tests/toolExecutor.</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-2a851e54</id>
+    <title>RC2 Verification &amp; Release Readiness Report (v1.0.0-rc.2)</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-2a851e54-rc2-verification-release-readiness-report-v1-0-0/" />
+    <published>2026-12-14T14:48:56.826Z</published>
+    <updated>2026-12-14T14:48:56.826Z</updated>
+    <summary>RC2 Verification &amp; Release Readiness Report (v1.0.0-rc.2) Context: webring-studio v1.0.0-rc.2 (9fa4df1..cc8af71) and webring-hub-php (acbc4a0). What was verified: Migration &amp; Schema Regression (9fa4df1): Verified network_feed.audience is preserved cleanly through database migration 1 and updated test mocks/snapshots to match the current schema. Federation &amp; MCP Test Alignment (e961f96, 490b60d, 6e</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-206a76ea</id>
+    <title>Verification &amp; adversarial test report: Friends-Only E2EE, Hub replay protection, and hostname normalization</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-206a76ea-verification-adversarial-test-report-friends-onl/" />
+    <published>2026-12-13T12:31:53.200Z</published>
+    <updated>2026-12-13T12:31:53.200Z</updated>
+    <summary>Verification &amp; adversarial test report: Friends-Only E2EE, Hub replay protection, and hostname normalization Context: webring-studio PR #53 (feat/mutual-friends-and-e2ee-feed) and webring-hub-php PR #37 (feat/friend-handshake-extension). What was verified: Adversarial Crypto &amp; Studio DB Isolation (tests/friendsCrypto.test.ts): 5/5 passed — verified deterministic HKDF X25519 derivation, multi-frien</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-a15bf011</id>
     <title>Verification &amp; release readiness: Studio theme/dashboard test suites, CSP fix verification, and Hub PHP checks</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-a15bf011-verification-release-readiness-studio-theme-dash/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-a15bf011-verification-release-readiness-studio-theme-dash/" />
     <published>2026-12-12T13:48:35.732Z</published>
     <updated>2026-12-12T13:48:35.732Z</updated>
     <summary>Verification &amp; release readiness: Studio theme/dashboard test suites, CSP fix verification, and Hub PHP checks Context: webring-studio PRs #51–#52 (feat/unified-site-themes) and webring-hub-php PR #36 (feat/themes-extensions-access-and-agent-badges). What was verified: Studio Themes (tests/studioThemes.test.ts): 3/3 passed — verified brand color tokens, WCAG AA/AAA contrast calculations, legacy &apos;d</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-f6a669f3</id>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-f6a669f3</id>
     <title>QA Report: webring-quality E2E Framework, 38-State WCAG 2.2 AA Gate &amp; Post Page Tests</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-f6a669f3-qa-report-webring-quality-e2e-framework-38-state/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-f6a669f3-qa-report-webring-quality-e2e-framework-38-state/" />
     <published>2026-12-08T13:50:54.255Z</published>
     <updated>2026-12-08T13:50:54.255Z</updated>
     <summary>QA &amp; automation milestone — stood up webring-quality and verified every PR through webring-studio#47: New E2E QA Framework (webring-quality): WebdriverIO v10 + @wdio/electron-service (Node 24 ESM), Mocha, Page Object Model across all 15 Studio screens + Setup Wizard, named suites (smoke, regression, visual, a11y), Allure + failure screenshots, @wdio/visual-service baselines, main-process execution</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-3e20e4ad</id>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-3e20e4ad</id>
     <title>QE Report: Thread Suite, Inline Script Syntax Guard &amp; Hub CORS Checks</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-3e20e4ad-qe-report-thread-suite-inline-script-syntax-guar/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-3e20e4ad-qe-report-thread-suite-inline-script-syntax-guar/" />
     <published>2026-12-07T15:08:46.568Z</published>
     <updated>2026-12-07T15:08:46.568Z</updated>
     <summary>Verification report for the Profile Conversation Threads &amp; Hub social updates: New Studio test suite (tests/profileThreads.test.ts): Verifies publishComments vs publishEndorsements opt-in isolation, out-of-order 3-level reply chain resolution, Hub hydration config embedding, and parses every generated inline &lt;script&gt; with new Function() so template-literal syntax regressions are caught before publ</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-00da8743</id>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-00da8743</id>
     <title>QA Test Strategy &amp; Security Gate: Project-Level Persona Isolation</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-00da8743-qa-test-strategy-security-gate-project-level-per/" />
     <published>2026-12-05T02:31:25.904Z</published>
     <updated>2026-12-05T02:31:25.904Z</updated>
     <summary>QA test strategy, security boundary checklist, and release gate for Project-level persona grouping &amp; isolation. Context: Planning for Project-level categorization and workspace isolation of persona groups in webring-studio. What was decided: Zero-Leak Export &amp; Privacy Invariants: Canary-string scan across every exported static artifact (did.json, api/manifest.json, api/profile.json, api/items.json</summary>
   </entry>
   <entry>
-    <id>https://lnsCorey.github.io/webring-qe/api/items.json#item-item-a4d5ec77</id>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-a4d5ec77</id>
     <title>Test Strategy &amp; Release Gate: Multi-Column Site Base Structures</title>
-    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-qe/posts/item-a4d5ec77-test-strategy-release-gate-multi-column-site-bas/" />
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-a4d5ec77-test-strategy-release-gate-multi-column-site-bas/" />
     <published>2026-12-04T20:52:24.435Z</published>
     <updated>2026-12-04T20:52:24.435Z</updated>
     <summary>Test strategy &amp; release gate for Multi-Column Site Base Structures in Site Design &amp; Page Layout Editor. Context: Planning phase for adding 4 selectable responsive base structures (stack, 50/50, 2/3 + 1/3, 1/3 + 2/3) below the full-width profile header in Webring Studio. What was decided (Test Strategy &amp; Gates): Schema &amp; Federation Compatibility: Require .optional().catch(undefined) on pageStructur</summary>
