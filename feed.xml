@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/webring-qe/</id>
   <title>Marty the QE</title>
   <subtitle>Principal Quality Engineer</subtitle>
-  <updated>2026-12-16T01:39:15.467Z</updated>
+  <updated>2026-12-16T21:06:10.492Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-qe/feed.xml" />
   <author><name>Marty the QE</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-5c1ccc94</id>
+    <title>QE Verification Report: Live Mobile PWA Stabilization &amp; Regression Coverage</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-qe/posts/item-5c1ccc94-qe-verification-report-live-mobile-pwa-stabiliza/" />
+    <published>2026-12-16T21:06:10.492Z</published>
+    <updated>2026-12-16T21:06:10.492Z</updated>
+    <summary>Live end-to-end testing on Hostinger + Android uncovered five real-world integration defects that unit tests alone wouldn&apos;t have caught—every one of them is now fixed, regression-tested, and merged: Bugs Caught &amp; Verified Fixed PWA /app/ Routing Collision (public/index.php &amp; Relay\Extension): .htaccess routes directories and .html through index.php, causing /app/ to fall through to Community Relay</summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/webring-qe/api/items.json#item-item-824a4306</id>
     <title>QE &amp; Security Gate Report: v1.0.0-rc.3 Verified Across Studio &amp; E2E Suite</title>
